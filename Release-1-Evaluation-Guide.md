@@ -1,4 +1,4 @@
-# User stories and task breakdow:
+# User stories and task breakdown:
 
 Money feature addition: https://github.com/angelshen55/DataScience/issues/2
 
