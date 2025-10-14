@@ -1,4 +1,4 @@
-# User stories and task breakdown:
+# User Stories and Task Breakdown:
 
 Money feature addition: https://github.com/angelshen55/DataScience/issues/2
 
@@ -7,7 +7,7 @@ Record table and history with statistic diagram: https://github.com/angelshen55/
 Photo taking interface: https://github.com/angelshen55/DataScience/issues/17
 
 
-# Commits showing implemented feature(shown in SHA):
+# Commits Showing Implemented Feature(shown in SHA):
 
 **Add price feature to original dataset**: 5303bf689a0a2ccf44813c73d543e523b8d6cc2b
 
@@ -20,13 +20,13 @@ Photo taking interface: https://github.com/angelshen55/DataScience/issues/17
 **Add broken line diagram for price history**: a059140f505a35aeae22c98698c57a3dc67de42a
 
 
-# CI/CD configuration file location:
+# CI/CD Configuration File Location:
 .github/workflows/android-ci.yml
 
 
-# Meeting notes and documentation:
+# Meeting Notes and Documentation:
 
-**Brainstorming file**: Improvement priority.md
+**Brainstorming File**: Improvement priority.md
 
 **First Discussion**: https://github.com/angelshen55/DataScience/issues/3
 
