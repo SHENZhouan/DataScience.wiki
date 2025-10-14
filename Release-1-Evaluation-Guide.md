@@ -13,6 +13,9 @@ Photo taking interface: https://github.com/angelshen55/DataScience/issues/17
 
 
 # Meeting notes and documentation:
+
 First Discussion: https://github.com/angelshen55/DataScience/issues/3
+
 9.19 Meeting: https://github.com/angelshen55/DataScience/issues/4
+
 9.25 Meeting: https://github.com/angelshen55/DataScience/issues/8
