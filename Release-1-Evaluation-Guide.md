@@ -1,6 +1,9 @@
 User stories and task breakdow:
+
 Money feature addition: https://github.com/angelshen55/DataScience/issues/2
+
 Record table and history with statistic diagram: https://github.com/angelshen55/DataScience/issues/16
+
 Photo taking interface: https://github.com/angelshen55/DataScience/issues/17
 
 Commits showing implemented feature:
