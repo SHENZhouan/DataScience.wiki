@@ -25,6 +25,9 @@ https://github.com/angelshen55/DataScience/commit/4455f2b49c140a6cfb4cabb256245a
 **Add broken line diagram for price history**: a059140f505a35aeae22c98698c57a3dc67de42a
 https://github.com/angelshen55/DataScience/commit/a059140f505a35aeae22c98698c57a3dc67de42a
 
+**Add image to text interface**: 4ffca790e0409c34e4e5f02b493dd7a22f8ad68f
+https://github.com/angelshen55/DataScience/commit/4ffca790e0409c34e4e5f02b493dd7a22f8ad68f
+
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # CI/CD Configuration File Location:
