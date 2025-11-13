@@ -107,9 +107,9 @@ Manual triggering via the workflow_dispatchevent in the GitHub UI.
 
 **​2.**Unit Testing:​​ Executes the unit test suite for the debug build variant (./gradlew :app:testDebugUnitTest). The results are then uploaded as a downloadable artifact.
 
-**3.**Instrumentation Testing:​​ Leverages the android-emulator-runneraction to automatically launch an Android emulator and run the Android instrumentation tests (./gradlew :app:connectedDebugAndroidTest). The results from these tests are also archived.
+**3.** Instrumentation Testing:​​ Leverages the android-emulator-runneraction to automatically launch an Android emulator and run the Android instrumentation tests (./gradlew :app:connectedDebugAndroidTest). The results from these tests are also archived.
 
-**4.**​Build:​​ Assembles the debug APK (./gradlew :app:assembleDebug).
+**4.**​ Build:​​ Assembles the debug APK (./gradlew :app:assembleDebug).
 
 ​**Concurrency Control:​​** The workflow includes a concurrency group setting that ensures only one CI run per branch is active at a time, automatically canceling any in-progress runs for the same branch to conserve resources.
 
