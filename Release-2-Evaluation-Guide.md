@@ -1,8 +1,11 @@
 # Aisleron Release 2 Summary
 ## Team members: 
-Sze LAI(50012728): slai354, working for 2 story points in this relese
+Sze LAI(50012728): slai354, working for 2 story points in this release
+
 Tingyi JIANG: 
+
 Zhouan SHEN: angelshen55
+
 
 
 ## Mobile App summary (max one paragraph)
