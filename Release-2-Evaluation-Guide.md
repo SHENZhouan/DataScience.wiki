@@ -69,8 +69,6 @@ Kotlin Coding Conventions:​ https://kotlinlang.org/docs/coding-conventions.htm
 
 2. app/src/main/kotlin/com/aisleron/data/record/RecordDao.kt (): help users check history about specific shop, date and product.
 
-### Stub files:
-
 
 ## Testing and Continuous Integration
 We adhere to the principle that each user story requires testing before it is considered complete. For all the new functions we have added—such as the Record Table, new product features, and the price related usecases — we have correspondingly developed unit tests to ensure their quality. Furthermore, for the UI-related tests, we implement them using the AndroidTest framework to conduct integrated instrumentation tests that run on an actual device or emulator.
