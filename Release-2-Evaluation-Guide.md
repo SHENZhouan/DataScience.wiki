@@ -46,7 +46,7 @@ Reason: Provide type-safe abstraction for SQLite, support data migration and ini
 
 ​Alternative considered: Considered Realm but was more familiar with SQL
 
-**3. Testing Framework **- JUnit 5(https://junit.org/)
+**3. Testing Framework** - JUnit 5(https://junit.org/)
 
 ​Reason: The modern testing framework, combined with coroutine testing support, effectively verifies the business logic at the domain layer.
 
