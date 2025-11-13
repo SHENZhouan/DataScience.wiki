@@ -12,11 +12,11 @@ Aisleon is an intelligent shopping list tool designed to simplify your purchasin
 ## Velocity 
 **Iteration 1:** https://github.com/angelshen55/DataScience/milestone/3
 
-Objective:Fix some bugs remaining in sprint 2, finish shop-product relation reorganization, history filter function addition and draw all UML grpahs needed.
+Objective: Fix some bugs remaining in sprint 2, finish shop-product relation reorganization, history filter function addition and draw all UML grpahs needed.
 
 **Iteration 2:** https://github.com/angelshen55/DataScience/milestone/4
 
-Objective:Further improvement on photo related function, which can automatically create products. Complete all the Unit test and Android test for modified app.
+Objective: Further improvement on photo related function, which can automatically create products. Complete all the Unit test and Android test for modified app.
 
 ## User Story:
 Total: 2 stories, 4 points over 4 weeks
