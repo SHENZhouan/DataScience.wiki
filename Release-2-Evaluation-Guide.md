@@ -21,7 +21,7 @@ Sprint 3 (X stories,  X points) [link]
 Sprint 4 (X stories, X points) [link]
 
 ## Overall Arch and Class diagram
-<img width="2000" height="100" alt="image" src="https://github.com/user-attachments/assets/13175aff-af75-48ae-8702-4a98c0da938e" />
+<img width="2000" height="200" alt="image" src="https://github.com/user-attachments/assets/13175aff-af75-48ae-8702-4a98c0da938e" />
 <img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/e44a00b7-4093-44d4-80cc-f49563bfdf7d" />
 <img width="1781" height="500" alt="image" src="https://github.com/user-attachments/assets/7f41fbbc-8311-4ad9-a144-32a04eb81d71" />
 
