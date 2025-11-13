@@ -63,11 +63,13 @@ Reason: Mature and stable, with a well-supported toolchain, and a clear separati
 Kotlin Coding Conventions:​ https://kotlinlang.org/docs/coding-conventions.html
 
 ## Code
-Key files: top 2 most important files that you wrote or changed (full path). We will also be randomly checking the code quality of files. Please let us know if there are parts of the system that are stubs or are a prototype so we grade these accordingly.
+### 2 most important files:
 
 1. app/src/main/kotlin/com/aisleron/ui/photos/PhotosFragment.kt(): use information we get in photos to add new products.
 
 2. app/src/main/kotlin/com/aisleron/data/record/RecordDao.kt (): help users check history about specific shop, date and product.
+
+### Stub files:
 
 
 ## Testing and Continuous Integration
@@ -109,7 +111,7 @@ Manual triggering via the workflow_dispatchevent in the GitHub UI.
 
 3. ​Instrumentation Testing:​​ Leverages the android-emulator-runneraction to automatically launch an Android emulator (API 29) and run the Android instrumentation tests (./gradlew :app:connectedDebugAndroidTest). The results from these tests are also archived.
 
-4. ​Build:​​ Assembles the debug APK (./gradlew :app:assembleDebug).
+4.​ Build:​​ Assembles the debug APK (./gradlew :app:assembleDebug).
 
 ​**Concurrency Control:​​** The workflow includes a concurrency group setting that ensures only one CI run per branch is active at a time, automatically canceling any in-progress runs for the same branch to conserve resources.
 
