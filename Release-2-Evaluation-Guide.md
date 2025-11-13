@@ -106,7 +106,6 @@ Manual triggering via the workflow_dispatchevent in the GitHub UI.
 ​1. Environment Setup:​​ Checks out the code, validates the Gradle wrapper, and sets up the necessary environment including JDK 17, the Android SDK, and Gradle.
 
 ​2. Unit Testing:​​ Executes the unit test suite for the debug build variant (./gradlew :app:testDebugUnitTest). The results are then uploaded as a downloadable artifact.
-
 3. Instrumentation Testing:​​ Leverages the android-emulator-runneraction to automatically launch an Android emulator and run the Android instrumentation tests (./gradlew :app:connectedDebugAndroidTest). The results from these tests are also archived.
 
 4.​ Build:​​ Assembles the debug APK (./gradlew :app:assembleDebug).
