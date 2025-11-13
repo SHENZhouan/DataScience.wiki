@@ -35,7 +35,7 @@ This UML class diagram outlines the core domain model of our inventory managemen
 Same content in: https://github.com/angelshen55/DataScience/issues/35
 
 ## Infrastructure
-**1.dependency injection** - Koin(https://insert-koin.io/)
+**1. dependency injection** - Koin(https://insert-koin.io/)
 
 Reason: Choose Koin because of its simple DSL configuration and excellent Kotlin support, which makes it suitable for medium-sized projects. Also follow the original style of cloned repo for easy modification.
 
