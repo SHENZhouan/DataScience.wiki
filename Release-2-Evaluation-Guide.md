@@ -107,7 +107,7 @@ Manual triggering via the workflow_dispatchevent in the GitHub UI.
 
 ​2. Unit Testing:​​ Executes the unit test suite for the debug build variant (./gradlew :app:testDebugUnitTest). The results are then uploaded as a downloadable artifact.
 
-3. ​Instrumentation Testing:​​ Leverages the android-emulator-runneraction to automatically launch an Android emulator (API 29) and run the Android instrumentation tests (./gradlew :app:connectedDebugAndroidTest). The results from these tests are also archived.
+3. Instrumentation Testing:​​ Leverages the android-emulator-runneraction to automatically launch an Android emulator and run the Android instrumentation tests (./gradlew :app:connectedDebugAndroidTest). The results from these tests are also archived.
 
 4.​ Build:​​ Assembles the debug APK (./gradlew :app:assembleDebug).
 
