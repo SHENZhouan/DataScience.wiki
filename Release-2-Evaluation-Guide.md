@@ -10,11 +10,11 @@ Zhouan SHEN (50012974): angelshen55, working for UML graphs, unit tests and CI/C
 Aisleon is an intelligent shopping list tool designed to simplify your purchasing management. You can quickly create the needed list, or easily scan the receipts after shopping, and it will automatically identify the products and archive them in the history record. The application will manage the status of each item or the specific location in the supermarket or at home, allowing you to have a clear overview of your purchases and inventory.
 
 ## Velocity 
-*Iteration 1: https://github.com/angelshen55/DataScience/milestone/3
+**Iteration 1:** https://github.com/angelshen55/DataScience/milestone/3
 
 Objective:...
 
-*Iteration 2: https://github.com/angelshen55/DataScience/milestone/4
+**Iteration 2:** https://github.com/angelshen55/DataScience/milestone/4
 
 Objective:...
 
@@ -65,28 +65,57 @@ Kotlin Coding Conventions:​ https://kotlinlang.org/docs/coding-conventions.htm
 ## Code
 Key files: top 2 most important files that you wrote or changed (full path). We will also be randomly checking the code quality of files. Please let us know if there are parts of the system that are stubs or are a prototype so we grade these accordingly.
 
-* 111
+1. app/src/main/kotlin/com/aisleron/ui/photos/PhotosFragment.kt(): use information we get in photos to add new products.
 
-* app/src/main/kotlin/com/aisleron/data/record/RecordDao.kt (https://github.com/angelshen55/DataScience/commit/e5592d10583375ffac1740fd195829762200ba87): Users can check history about specific shop, date and product.
+2. app/src/main/kotlin/com/aisleron/data/record/RecordDao.kt (): help users check history about specific shop, date and product.
 
 
 ## Testing and Continuous Integration
-Each story needs a test before it is complete. If some classes/methods are missing unit tests, please describe why and how you are checking their quality. Please describe any unusual aspects of your testing approach.
+We adhere to the principle that each user story requires testing before it is considered complete. For all the new functions we have added—such as the Record Table, new product features, and the price related usecases — we have correspondingly developed unit tests to ensure their quality. Furthermore, for the UI-related tests, we implement them using the AndroidTest framework to conduct integrated instrumentation tests that run on an actual device or emulator.
 
-List the 2 most important tests that you wrote or changed with links below.
+In terms of our overall testing approach, we employ some additional end-to-end validation methods. A notable example is our use of a dedicated app download testing process. By installing and testing the application build in a real-environment scenario, we were able to identify and subsequently resolve a subtle bug concerning the product and shop relationship, which was not easily detectable in isolated unit tests.
 
-Test File path with clickable GitHub link
+### 2 most important tests that you wrote or changed
 
-What is it testing (1 line description)
+1. app/src/test/java/com/aisleron/domain/product/usecase/IsPricePositiveUseCaseTest.kt (https://github.com/angelshen55/DataScience/commit/8b0e2522d480bf384d3cd141b7ddeccd51cff677): A new test usecase for added feature price positiveness.
 
-List the 2 most important UI end to end (espresso) tests with links below.
+2. app/src/test/java/com/aisleron/data/DataLayerTest.kt (https://github.com/angelshen55/DataScience/commit/e5592d10583375ffac1740fd195829762200ba87): A tester to check all changes we have done in data layer(Record and Product).
 
-Test File path with clickable GitHub link
+### 2 most important UI end to end (espresso) tests
 
-What is it testing (1 line description)
+1. app/src/test/java/com/aisleron/domain/product/usecase/IsPricePositiveUseCaseTest.kt (https://github.com/angelshen55/DataScience/commit/8b0e2522d480bf384d3cd141b7ddeccd51cff677): A new test usecase for added feature price positiveness.
+
+2. app/src/test/java/com/aisleron/data/DataLayerTest.kt (https://github.com/angelshen55/DataScience/commit/e5592d10583375ffac1740fd195829762200ba87): A tester to check all changes we have done in data layer(Record and Product).
 
 
-Describe your continuous integration environment. Include a link to your CI.
+### Our Continuous Integration Environment
+Our Android project utilizes ​GitHub Actions​ as our CI/CD platform, which is directly integrated with our GitHub repository. The workflow is specifically configured for building and testing the debug version of our application.
+
+​**Key Configuration Details:​​**
+
+​Trigger Conditions:​​ The pipeline automatically executes on three events:
+
+Pushes to the mainor workflowUpdatebranches.
+
+The creation or update of any pull request.
+
+Manual triggering via the workflow_dispatchevent in the GitHub UI.
+
+**​Pipeline Stages:​​**
+
+​1. Environment Setup:​​ Checks out the code, validates the Gradle wrapper, and sets up the necessary environment including JDK 17, the Android SDK, and Gradle.
+
+​2. Unit Testing:​​ Executes the unit test suite for the debug build variant (./gradlew :app:testDebugUnitTest). The results are then uploaded as a downloadable artifact.
+
+3. ​Instrumentation Testing:​​ Leverages the android-emulator-runneraction to automatically launch an Android emulator (API 29) and run the Android instrumentation tests (./gradlew :app:connectedDebugAndroidTest). The results from these tests are also archived.
+
+4. ​Build:​​ Assembles the debug APK (./gradlew :app:assembleDebug).
+
+​**Concurrency Control:​​** The workflow includes a concurrency group setting that ensures only one CI run per branch is active at a time, automatically canceling any in-progress runs for the same branch to conserve resources.
+
+​**Permissions:​​** The workflow is granted contents: writepermission, which is typically used for operations like uploading build artifacts.
+
+Our CI file link:
 
 ## How AI is used in your project
 
