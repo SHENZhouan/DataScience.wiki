@@ -21,6 +21,10 @@ Sprint 3 (X stories,  X points) [link]
 Sprint 4 (X stories, X points) [link]
 
 ## Overall Arch and Class diagram
+<img width="2877" height="500" alt="image" src="https://github.com/user-attachments/assets/13175aff-af75-48ae-8702-4a98c0da938e" />
+<img width="3757" height="3105" alt="image" src="https://github.com/user-attachments/assets/e44a00b7-4093-44d4-80cc-f49563bfdf7d" />
+<img width="1781" height="803" alt="image" src="https://github.com/user-attachments/assets/7f41fbbc-8311-4ad9-a144-32a04eb81d71" />
+
 Show us the architecture and layers you have recovered from your application, along with the main classes and their diagrams. You may also include individual class diagrams in your GitHub stories. Write one paragraph here to describe your system’s architecture.
 
 ## Infrastructure
@@ -33,14 +37,12 @@ Alternatives Considered (max 1 paragraph)
 Mention other options you explored and explain why they were not selected.
 
 ## Name Conventions
-List your naming conventions or just provide a link to the standard ones used online.
+Kotlin Coding Conventions:​ https://kotlinlang.org/docs/coding-conventions.html
 
 ## Code
 Key files: top 2 most important files that you wrote or changed (full path). We will also be randomly checking the code quality of files. Please let us know if there are parts of the system that are stubs or are a prototype so we grade these accordingly.
 * 111
-* 222
-File path with clickable GitHub link
-Purpose (1 line description)
+* app/src/main/kotlin/com/aisleron/data/record/RecordDao.kt (https://github.com/angelshen55/DataScience/commit/e5592d10583375ffac1740fd195829762200ba87): Users can check history about specific shop, date and product.
 
 
 ## Testing and Continuous Integration
@@ -58,4 +60,4 @@ What is it testing (1 line description)
 Describe your continuous integration environment. Include a link to your CI.
 
 ## How AI is used in your project
-Please state where and how AI tools are used in your project following our Course AI Policy (https://hkust-gz.instructure.com/courses/2383)
+We use Tencent Yuanbao and Cursor to help with the code debugging and correction.
